@@ -19,10 +19,18 @@
 
 # production
 /build
+/generated-docs/
 
 # misc
 .DS_Store
 *.pem
+*.p12
+*.pfx
+*.key
+*.crt
+*.cert
+id_rsa*
+id_ed25519*
 
 # debug
 npm-debug.log*
@@ -32,9 +40,15 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.local.example
 
 # vercel
 .vercel
+
+# editor and assistant-local state
+.vscode/
+.idea/
+.claude/
 
 # typescript
 *.tsbuildinfo
